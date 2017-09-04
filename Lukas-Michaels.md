@@ -1,1 +1,1 @@
-Lukas' sad diary
+#Lukas
