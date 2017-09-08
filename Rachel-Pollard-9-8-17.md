@@ -1,0 +1,5 @@
+#Week 1 of Sprint 1 
+
+This week was focused on learning since neither Lukas nor I have worked with the technologies that we are using for this project.  We did this intentionally because we wanted to project to serve a dual purpose - 1. to create a tool for the villanova community to use, 2. expand our knowledge of the newest technologies.  We watched many hours of youtube tutorials about the MERN stack to begin learning how to develop a website with this stack.  This week we also looked at some bootstrap templates to begin thinking about the physical appearance of the website.  
+
+Next week, we are planning on actually beginning the implementation of the website. The first feature we will focus on implementing will just be displaying all the housing information which will include a connection from the UI all the way to the backend. 
