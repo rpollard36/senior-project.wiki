@@ -1,0 +1,7 @@
+Week 1 of Sprint 1
+
+This week we worked on learning the new stack that we will be using to create this project. We specifically chose the MERN stack because we haven't used any of those technologies before and we wanted to learn some industry standard tools. Since we chose to use a stack we weren't familiar with, this week we needed to study up on them. 
+
+We started with reading the official documentation of React from their official website. After finding out it's purpose and how/why it must be used, we moved onto other tutorials that showed it in action. We found that watching someone use React in a project on a YouTube video actually helped us a lot. This way we could see exactly the process that a programmer would use to add it to their project and the result.
+
+The goal of this sprint was to become familiar with a large portion of the technologies we were going to use. But on top of learning, we also wanted to create a concrete start to our project. So we looked into stylesheets and frameworks to create the UI of our website. We decided to use Bootstrap, which is also a new technology for us, but also another industry standard that is easy to use. As of this week, we have a barebones website running locally with no functionality. 
