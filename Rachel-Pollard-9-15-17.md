@@ -1,1 +1,4 @@
-Week 2 of Sprint 1
+#Week 2 of Sprint 1
+
+This week I began looking into the Mongo DB set up.  I created an account, set up a cluster, and began familiarizing myself with the way Mongo works.  I also began working through Node tutorials.  As expected, working with a new stack of technology is causing the project to move at slower pace than it would have if we worked with technologies that we were more familiar with. 
+Next week, I am hoping to accomplish more implementation of the backend.  I plan to organize all of the information that we need and determine all of the columns that we wish to display in the grid of information. Currently the only information that is given by Villanova is the address and a phone number.  I am planning on adding a distance from Villanova column at the very least.  I also hope to collaborate with Lukas on some other front end aspects.    
