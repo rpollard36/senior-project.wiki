@@ -1,0 +1,3 @@
+#Week 3 of Sprint 1
+
+This week was unfortunately busier than I expected in regards to other classes.  Lukas and I were able to sit together for a few hours and finalize a template of what our site is going to look like before moving onto adding dynamic functionality to some of the buttons and features of the webpage.  Since this week was so busy, this weekend will be dedicated to working further on developing the site in preparation for the demo next Wednesday.  My main focus will be adding the main grid to display all of the housing information since we still do not have that implemented due to some complications with connecting mongo and node.  
