@@ -1,0 +1,1 @@
+Unfortunately this week has been unproductive for our senior project since I was studying for midterms over the weekend, and I have been at the Grace Hopper conference throughout the week (Hi from Orlando!). I hope to make up for this lost time over fall break! 
