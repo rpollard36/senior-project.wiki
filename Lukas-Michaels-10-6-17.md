@@ -1,0 +1,5 @@
+This week we did more research into the MERN stack and how we are going to move forward with implementing more of the frameworks other than React. React has proven to be difficult and we talked about moving away from Meteor and starting over. But in the meantime we did more research into MongoDB, which is definitely the database we want to use.
+
+For MongoDB we learned how it works and how it differs from how we are used to Oracles type of database. MongoDB stores information and takes information as a JSON so its something were both used to and were happy to see. That file structure makes it easier for us to put in our information about Villanova housing. We added 5 examples properties and addresses from around the area.
+
+Next week we work we want to integrate the data from our MongoDB database into the frontend of our website.
