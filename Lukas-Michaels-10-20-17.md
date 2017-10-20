@@ -1,0 +1,3 @@
+This week we wanted to get back from break and relearn what we were doing a weeks ago. A few weeks ago we were trying to learn another type of the MERN stack to add to the React website. We decided to create the MongoDB database where we are going to hold our information on the properties surrounding Villanova University. Although the university has all the listings in text format on the website, we want to talk that data and make a visual representation.
+
+We went to the official documentation on MongoDB's website and reread that and then also went to some unofficial documentation. MongoDB is far easier, and in my opinion more superior, than the Oracle database we learned to create and use in our past classes. 
