@@ -1,0 +1,3 @@
+This week we learned more about the MERN stack and got together and worked on the navigation bar and the POST and GET requests. For the navigation bar we now have dropdown capabilities and that further enhances the experience for the user. We had trouble with that at first, since it is not as easy to implement as using Bootstrap and normal HTML and CSS. 
+
+Then we worked on the POST and GET requests. We are having a lot of issues with that and this part of the project will probably continue into the next week.
