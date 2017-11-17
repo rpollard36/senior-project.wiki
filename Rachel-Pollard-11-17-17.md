@@ -1,0 +1,3 @@
+This week we were still struggling with getting the connections to work between the front end and back end when a user submits the survey.  I got extremely frustrated so I moved on to making the look of the grid page look better.  I found a library that allows me to implement the grid with sorting features, which is something extremely important.  If there is more time in the future, I would like to go back and change this grid to have the ability to inline search for different elements in the list.  
+
+Next week might not be too productive because of the holiday, but I hope to devote some time to look at getting the survey to submit properly.  Hopefully a pair of fresh, less frustrated eyes will do the trick :)
