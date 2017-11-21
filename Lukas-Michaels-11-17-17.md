@@ -1,0 +1,3 @@
+This past week we were having some issues with our survey and how our website was gonna work with it. The survey's purpose is to take information about the user and using that information, decide the best place to live for that Villanovan in the area. However, this past week we were having issues with submitting that data and how the frontend worked with the backend.
+
+We decided to call off the work and just do general research into enhancing the experience of the website. We looked for some ways to simplify and make the filtering of the property list more enjoyable. But besides that, we decided to work on it after we come back from break.
